@@ -9,7 +9,7 @@ It simulates the "Deterministic Document & GST AI" service Akshora advertises (9
 Akshora pitches applied AI document services but has no public, runnable demo — their `/work` page returns 404 and there's no public repo a prospect can try without booking a call. This closes that gap.
 
 ## Deliverable
-- **Live link**: https://kish0re.web.app/akshora-spec/ (static, deploys to Firebase Hosting)
+- **Live link**: https://akshora-gst-ocr-demo.web.app (static, Firebase Hosting — separate site so your portfolio root at kish0re.web.app is untouched)
 - **Source**: github.com/codedbykishore/akshora-gst-ocr-demo (pending public repo approval)
 
 ## Stack
